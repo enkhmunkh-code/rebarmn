@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #eee;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  font-weight: bold;
+}
+
+#add-row-btn {
+  background-color: #4CAF50;
+  color: white;
+  font-size: 18px;
+  width: 50px;
+}
+#add-row-btn:hover {
+  background-color: #45a049;
+}
+
+#calculate-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+button.remove {
+  background-color: #f44336;
+}
+button.remove:hover {
+  background-color: #d32f2f;
+}
+
+/* Контрол хэсэг: + зүүн, тооцоолох баруун */
+#controls {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 600px) {
+  #controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #add-row-btn, #calculate-btn {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+#result {
+  margin-top: 20px;
+}
+
+#result table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#result th, #result td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+.result-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}

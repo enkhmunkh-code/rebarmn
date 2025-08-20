@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Арматурын тооцоолуур</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Арматурын тооцоолуур</h1>
+
+  <table id="input-table">
+    <thead>
+      <tr>
+        <th>Диаметр</th>
+        <th>Урт (мм)</th>
+        <th>Тоo (ш)</th>
+        <th>Өөрчлөх</th>
+      </tr>
+    </thead>
+    <tbody id="input-rows"></tbody>
+  </table>
+
+  <div id="controls">
+    <button id="add-row-btn" onclick="addRow()">+</button>
+    <button id="calculate-btn" onclick="calculate()">Тооцоолох</button>
+  </div>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
